@@ -2,20 +2,29 @@
 
 # Hey, I’m Amogh.
 
-I study computer science at **UT Austin** (B.S., expected May 2029). I like getting models small enough to run on my own machine, then throwing weird inputs at them to see where they break.
+I study computer science at **UT Austin**. I like getting models small enough to run on my own machine, then throwing weird inputs at them to see where they break.
 
 [Portfolio](https://amoghastagi.dev/) · [LinkedIn](https://linkedin.com/in/amoghastagi)
 
 ## Things I’ve built
 
-- **[Reef Guard](https://github.com/srisain-ux/IronGuard)** · At HackUTD, our team built a browser-based scam forecaster with PyTorch and ONNX. It warned **2.35 turns early** on average across 259 held-out synthetic threads, with a **0.77% false-positive rate** on benign threads. [Try a sample conversation ↗](https://amoghastagi.dev/#reef)
-- **[Nook](https://github.com/amohash/nook)** · A study-spot finder that re-ranks cached venues as you change filters, with **zero extra places API calls**. One TypeScript scorer powers the API and the offline React Native fallback. [Try the ranker ↗](https://amoghastagi.dev/#nook)
-- **[Cutback](https://github.com/amohash/cutback)** · Runs Whisper in a browser worker and shifts SRT captions when you cut a repeated take. Footage stays on your device. [Open the editor ↗](https://cutback-pi.vercel.app/)
-- **[Counterpart](https://github.com/amohash/counterpart)** · Two agents argue over a financial forecast. You see the proposed edit and both arguments before deciding whether to apply it. [Try a proposal ↗](https://counterpart-eight.vercel.app/)
+- **[Reef Guard](https://github.com/srisain-ux/IronGuard)** · At HackUTD, our team paired MiniLM embeddings with an attention-based PyTorch GRU to predict scam family, next stage, and turns until the first sensitive request. The model runs in the browser through ONNX Runtime Web. Across 259 held-out synthetic threads, it warned **2.35 turns early** on average and flagged **0.77%** of benign threads. [Try a sample conversation ↗](https://amoghastagi.dev/#reef)
+- **[Nook](https://github.com/amohash/nook)** · One deterministic TypeScript scorer ranks venues across seven weighted components and applies strict hours, price, and amenity filters. The Express API and offline React Native fallback share that scorer. Cached filter changes make **zero SerpApi calls**, and all three layers produced identical rankings across **168 automated checks**. [Try the ranker ↗](https://amoghastagi.dev/#nook)
+- **[Cutback](https://github.com/amohash/cutback)** · Resamples audio to 16 kHz and runs Whisper in a Web Worker using **28-second windows with 4-second overlap**. The editor recalculates and exports SRT timestamps after timeline cuts. Footage stays on your device. [Open the editor ↗](https://cutback-pi.vercel.app/)
+- **[Counterpart](https://github.com/amohash/counterpart)** · Exposes **11 WebMCP tools** for reading a 24-month financial model, running scenarios, and reviewing proposed edits. BroadcastChannel syncs proposals across tabs, and only the user can approve a change to the forecast. [Try a proposal ↗](https://counterpart-eight.vercel.app/)
 
 ## In the field
 
-At **JUMP Transit**, I cut React Native load times by **30%** across 120 timed trials on four iOS and Android devices by removing unnecessary renders and deferring nonessential UI.
+### JUMP Transit · Software Engineering Intern
+
+- Cut React Native load times by **30%** across 120 timed trials on four iOS and Android devices by removing unnecessary re-renders and deferring nonessential UI.
+- Shipped **5+ React Native and Cloudflare features** and fixed **10+ mobile bugs** involving location detection, map rendering, accessibility, payment feedback, and crash stability.
+- Used PostHog location surveys to guide driver staging alongside hexagonal pickup indexing and driver-availability filters. Average pickup time fell by **about five minutes** in a two-week before-and-after evaluation.
+
+### Kinetik Tech LLC · Business Lead Intern
+
+- Built Python extraction pipelines with Playwright, Selenium, and BeautifulSoup. Paginated GitHub contributor and stargazer queries with GraphQL and sourced **10,000+ contacts** across several platforms.
+- Validated and deduplicated records in Supabase and added structured error logging by source. The automated outreach workflow drove **100+ registrations** for a $35,000 AI agent competition.
 
 ## Lately
 
