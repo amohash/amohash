@@ -1,4 +1,7 @@
-<img src="./assets/beacon-bay.jpg" alt="A lighthouse across a twilight bay beneath amber clouds" width="100%">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/beacon-bay.jpg">
+  <img src="./assets/beacon-bay.gif" alt="A lighthouse across a twilight bay beneath amber clouds" width="100%">
+</picture>
 
 # Hey, I’m Amogh.
 
