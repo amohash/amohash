@@ -3,11 +3,17 @@
   <img src="./assets/beacon-bay.gif" alt="A lighthouse across a twilight bay beneath amber clouds" width="100%">
 </picture>
 
-# Hey, I’m Amogh.
+<h1>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hello.png">
+    <img src="./assets/hello.gif" alt="Hey, I'm Amogh!" width="720" height="96">
+  </picture>
+</h1>
 
 I study computer science at **UT Austin**. I like getting models small enough to run on my own machine, then throwing weird inputs at them to see where they break.
 
-[Portfolio](https://amoghastagi.dev/) · [LinkedIn](https://linkedin.com/in/amoghastagi)
+<a href="https://amoghastagi.dev/"><img src="./assets/portfolio.svg" alt="Portfolio" width="111" height="30"></a>
+<a href="https://www.linkedin.com/in/amoghastagi/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="111" height="30"></a>
 
 ## Things I’ve built
 
